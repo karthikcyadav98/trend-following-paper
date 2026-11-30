@@ -1,5 +1,5 @@
 {
-  "generated": 1795459341449,
+  "generated": 1796067691423,
   "journal": {
     "tested": 22,
     "by_verdict": {
@@ -38,14 +38,14 @@
   "watch": [
     {
       "book": "trend-following",
-      "live_return": -0.03865991774657118,
-      "days": 87,
+      "live_return": -0.034630752073638416,
+      "days": 92,
       "status": "NORMAL",
       "detail": "live is inside the predicted distribution",
-      "expected": 0.03038095238095238,
-      "lo": -0.06245505253914212,
-      "hi": 0.12321695730104688,
-      "sd": 0.04641800246004725
+      "expected": 0.03212698412698412,
+      "lo": -0.06333945641544558,
+      "hi": 0.12759342466941384,
+      "sd": 0.047733220271214856
     }
   ],
   "reverify": [
