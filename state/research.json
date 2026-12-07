@@ -1,5 +1,5 @@
 {
-  "generated": 1796067691423,
+  "generated": 1796674182363,
   "journal": {
     "tested": 22,
     "by_verdict": {
@@ -38,14 +38,14 @@
   "watch": [
     {
       "book": "trend-following",
-      "live_return": -0.034630752073638416,
-      "days": 92,
+      "live_return": -0.031537979202289734,
+      "days": 97,
       "status": "NORMAL",
       "detail": "live is inside the predicted distribution",
-      "expected": 0.03212698412698412,
-      "lo": -0.06333945641544558,
-      "hi": 0.12759342466941384,
-      "sd": 0.047733220271214856
+      "expected": 0.033873015873015874,
+      "lo": -0.06415330064534937,
+      "hi": 0.13189933239138113,
+      "sd": 0.04901315825918262
     }
   ],
   "reverify": [
@@ -66,8 +66,8 @@
     {
       "name": "trend.alpha_vs_ff3",
       "status": "HOLDS",
-      "mean": 0.0003478963524140821,
-      "z": 3.246943227782535,
+      "mean": 0.00034789635241408207,
+      "z": 3.2469432277825345,
       "required_z": 3.065383151644742
     }
   ],
